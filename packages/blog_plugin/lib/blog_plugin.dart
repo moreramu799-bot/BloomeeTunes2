@@ -1,3 +1,2 @@
 import'package.flutter/services.dart;
-'class BlogP lugin&
-static const MethodChannel_channel=Method channel('blog_plugin');
+'class Blogplugin{_channel=MethodChannel (blog_plugin'); getplaformVersion async_channel.invokeMethod<String>('getplatformVersion');
